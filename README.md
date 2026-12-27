@@ -2,6 +2,8 @@
 
 *The app's screens use the working name **Perfil Alto**.*
 
+*History: built in a private repository in 2026 and published here later, so this repository's commit history starts at publication.*
+
 **Español:** [README.es.md](README.es.md) · **Online demo:** [flushroyale.github.io/perfil-alto-mvp](https://flushroyale.github.io/perfil-alto-mvp/) (a clickable static snapshot of the real pages, in English and Spanish)
 
 > **Synthetic data only. Not a launched product.** An MVP built to show how a lender could underwrite informal

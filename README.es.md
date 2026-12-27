@@ -2,6 +2,8 @@
 
 *Las pantallas de la app usan el nombre de trabajo **Perfil Alto**.*
 
+*Historial: desarrollado en un repositorio privado en 2026 y publicado aquí después; por eso el historial de commits empieza con la publicación.*
+
 **English:** [README.md](README.md) · **Demostración en línea:** [flushroyale.github.io/perfil-alto-mvp](https://flushroyale.github.io/perfil-alto-mvp/) (copia estática de las páginas reales, en español e inglés)
 
 > **Solo datos sintéticos. No es un producto lanzado.** Un MVP que muestra cómo una entidad financiera podría evaluar a
