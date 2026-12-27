@@ -13,7 +13,7 @@
    2026-12-29 / 2027-01-05: upgrade hono / @hono/node-server (moderate advisories; fixes too new for the two-week rule).
 2. ~~Visibility~~ decided 2026-12-25: the owner chose a new repo. A history-clean copy (author e-mails rewritten to the
    GitHub noreply address, the old bank name removed from every commit and image, tree identical to `main`) is the
-   **public** repo `flushRoyale/perfil-alto-mvp`, linked from the GitHub profile. This repo stays private. Before each
+   **public** repo `flushRoyale/perfil-credit-bolivia`, linked from the GitHub profile. This repo stays private. Before each
    sync: `npm run check` and the manual scan (synthetic names, phones +59170000xxx, `.example` e-mails, no keys).
 
 ## How to run the demo

@@ -12,7 +12,7 @@ import { createTestPlatform, type TestPlatform } from '../test/harness/createTes
 import type { TestBrowser } from '../test/harness/http.ts';
 
 type Lang = 'en' | 'es';
-const REPO = 'https://github.com/flushRoyale/perfil-alto-mvp';
+const REPO = 'https://github.com/flushRoyale/perfil-credit-bolivia';
 const OUT = resolve(process.argv[2] ?? 'var/site');
 const juana = PERSONAS.borrowers.juana;
 

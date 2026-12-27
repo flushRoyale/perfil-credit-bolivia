@@ -1,6 +1,6 @@
 # Perfil Credit Bolivia: consent-based credit underwriting for micro-merchants (MVP)
 
-*The app's screens use the working name **Perfil Alto**.*
+***Perfil Credit Bolivia** is the project's name. The app's screens use its working name, **Perfil Alto**.*
 
 *History: built in a private repository in 2026 and published here later, so this repository's commit history starts at publication.*
 
@@ -9,7 +9,7 @@
 - The lender gets a cash-flow underwriting against its own policy (DSCR, debt-to-income, revenue volatility, a sales −20% stress test), a five-page credit memo built on the 5 Cs, and a simulated portfolio with expected loss.
 - Example: a Bs 20,000 request fails the stress test (stressed DSCR 0.80), so the tool recommends Bs 14,500. TypeScript and PostgreSQL, 565 tests, synthetic data only.
 
-**Español:** [README.es.md](README.es.md) · **Online demo:** [flushroyale.github.io/perfil-alto-mvp](https://flushroyale.github.io/perfil-alto-mvp/) (a clickable static snapshot of the real pages, in English and Spanish)
+**Español:** [README.es.md](README.es.md) · **Online demo:** [flushroyale.github.io/perfil-credit-bolivia](https://flushroyale.github.io/perfil-credit-bolivia/) (a clickable static snapshot of the real pages, in English and Spanish)
 
 > **Synthetic data only. Not a launched product.** An MVP built to show how a lender could underwrite informal
 > micro-merchants in El Alto, Bolivia, from data the merchant chooses to share, with every access logged and shown back

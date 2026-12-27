@@ -1,6 +1,6 @@
 # Perfil Credit Bolivia: evaluación de crédito con permiso del cliente, para comerciantes (MVP)
 
-*Las pantallas de la app usan el nombre de trabajo **Perfil Alto**.*
+***Perfil Credit Bolivia** es el nombre del proyecto. Las pantallas de la app usan su nombre de trabajo, **Perfil Alto**.*
 
 *Historial: desarrollado en un repositorio privado en 2026 y publicado aquí después; por eso el historial de commits empieza con la publicación.*
 
@@ -9,7 +9,7 @@
 - La entidad obtiene una evaluación del flujo de caja frente a su propia política (DSCR, deuda sobre ingresos, volatilidad de ventas, prueba de estrés con ventas −20%), un informe de crédito de cinco páginas con las 5 C y una cartera simulada con pérdida esperada.
 - Ejemplo: una solicitud de Bs 20.000 no pasa la prueba de estrés (DSCR estresado 0,80), así que la herramienta recomienda Bs 14.500. TypeScript y PostgreSQL, 565 pruebas, solo datos sintéticos.
 
-**English:** [README.md](README.md) · **Demostración en línea:** [flushroyale.github.io/perfil-alto-mvp](https://flushroyale.github.io/perfil-alto-mvp/) (copia estática de las páginas reales, en español e inglés)
+**English:** [README.md](README.md) · **Demostración en línea:** [flushroyale.github.io/perfil-credit-bolivia](https://flushroyale.github.io/perfil-credit-bolivia/) (copia estática de las páginas reales, en español e inglés)
 
 > **Solo datos sintéticos. No es un producto lanzado.** Un MVP que muestra cómo una entidad financiera podría evaluar a
 > comerciantes informales de El Alto, Bolivia, con los datos que el comerciante decide compartir. Cada acceso queda
