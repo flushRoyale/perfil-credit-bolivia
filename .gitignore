@@ -6,3 +6,6 @@ var/
 .DS_Store
 *.log
 coverage/
+
+# Local agent notes, not published
+CLAUDE.md
